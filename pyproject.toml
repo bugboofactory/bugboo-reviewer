@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bugboo-reviewer"
+version = "0.5.0rc5"
+description = "Two-pass AI code reviews for committed Git changes, with line-level findings and resumable checkpoints"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "Bugboo Factory"}]
+keywords = ["code-review", "git", "pull-request"]
+
+[project.scripts]
+bugboo-reviewer = "bugboo_reviewer.cli:main"
+
+[project.urls]
+Repository = "https://github.com/bugboofactory/bugboo-reviewer"
+Issues = "https://github.com/bugboofactory/bugboo-reviewer/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

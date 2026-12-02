@@ -1,0 +1,10 @@
+{
+  "name": "bugboo-reviewer",
+  "version": "0.5.0-rc.5",
+  "description": "Two-pass AI code reviews for committed Git changes",
+  "license": "Apache-2.0",
+  "repository": "github:bugboofactory/bugboo-reviewer",
+  "bin": { "bugboo-reviewer": "bin/bugboo-reviewer.cjs" },
+  "engines": { "node": ">=18" },
+  "files": ["bin/bugboo-reviewer.cjs", "src/bugboo_reviewer/**/*.py"]
+}
