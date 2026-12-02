@@ -12,6 +12,8 @@
 
 Review a Git change from your terminal. Bugboo reads the committed patch, checks proposed findings against the code, and writes a JSON report with file paths, line numbers, and a record of what it skipped. Point it at two revisions to review a feature branch locally or collect the report in CI.
 
+From the [Bugboo](https://bugboo.dev/) project, alongside [Bugboo Factory](https://github.com/bugboofactory/bugboo).
+
 ## Install
 
 Both installers run the same engine and require Git and Python 3.10 or later on your PATH.
